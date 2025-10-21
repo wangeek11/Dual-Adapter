@@ -1,0 +1,16 @@
+*.png
+*.csv
+*.txt
+*.pth
+__pycache__/
+*.pyc
+__pycache__
+alignlib/__pycache__
+clip/__pycache__
+datasets/__pycache__
+loralib/__pycache__
+.history
+nvidia-fabricmanager-535_535.247.01-1_amd64.deb
+*.pyc
+__pycache__/
+output/*.pth
